@@ -7,7 +7,8 @@ Por: Laura Yumi Rodrigues Shiguemori RA:10735619
 ***
 ## Links:
 [Link do vídeo:](url)
-[Link do protótipo interativo:](url)
+
+[Link do protótipo interativo:](https://yumi101o.github.io/Prototipo-interativo/)
 ***
 
 ## Storyboard: Sequência de Navegação - Caminho Feliz
